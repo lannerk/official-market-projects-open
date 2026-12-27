@@ -1,0 +1,1 @@
+# A false alarm of check-clean.py: one line, the path, a tab, the text it found.
