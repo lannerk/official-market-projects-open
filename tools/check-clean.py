@@ -8,7 +8,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RULES = [
     ("internal number", re.compile(r"(?<![A-Za-z0-9])(?:[KTB]-\d{3,4}|AD\d{2,3})(?![A-Za-z0-9])")),
     ("name of a seat", re.compile("监督席|审查席|开发席|维护席|研究席|帮手[0-9一二三四五六七八九]")),
-    ("path of a home project", re.compile(r"claude-outputs[/\\]|ai[/\\](?:tasks|mail|state|rules)[/\\]|[A-Za-z]:\\projects\\")),
+    ("path of a home project", re.compile(r"claude-outputs[/\\]|ai[/\\](?:tasks|mail|state|rules)[/\\]|[A-Za-z]:\\projects\\|ops[/\\](?:scripts|verify)[/\\]|src[/\\](?:piev|frey|craft)[/\\]|product[/\\]requirements[/\\]")),
     ("private network address", re.compile(r"(?<![0-9.])(?:192\.168|10\.\d{1,3}|172\.(?:1[6-9]|2\d|3[01]))\.\d{1,3}\.\d{1,3}(?![0-9])")),
     ("looks like a key", re.compile(r"(?:sk-[A-Za-z0-9_-]{20,}|gh[pousr]_[A-Za-z0-9]{30,}|AKIA[0-9A-Z]{16}|-----BEGIN [A-Z ]*PRIVATE KEY-----)")),
 ]

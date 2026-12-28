@@ -16,6 +16,7 @@ frey/        Frey 这边做的
   examples/
   _shared/
 solbit/      Solbit 这边做的（下面一样）
+protocol/    两家都照办的包的格式（现在有风格包的）
 docs/        这个仓库自己的规矩
 templates/   新包的骨架
 tools/       两个检查
@@ -31,7 +32,8 @@ PACKAGES.md  现在有哪些包
 | 该放这个仓还是另一个 | `docs/open-or-private.md` |
 | 怎么发布 | `docs/release.md` |
 | 现在有哪些包 | `PACKAGES.md` |
+| 风格包该怎么写、怎么校验 | `protocol/style/README.md` |
 
 ## 许可证
 
-每个包的许可证在它自己目录的 `LICENSE` 里，各不相同。根上这几份说明和 `tools/` 下的脚本用 MIT 许可证，见 `LICENSE`。
+每个包的许可证在它自己目录的 `LICENSE` 里，各不相同。根上这几份说明、`protocol/` 和 `tools/` 下的脚本用 MIT 许可证，见 `LICENSE`。

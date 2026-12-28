@@ -1,0 +1,1119 @@
+{
+  "schemaVersion": 1,
+  "source": "Solbit 宿主的令牌表",
+  "updated": "2026-11-29",
+  "note": "themes 里为 null 表示该主题不覆盖、继承 dark 值。hc 是高对比外观，风格包改不了它。",
+  "themes": [
+    "dark",
+    "light",
+    "hc"
+  ],
+  "groups": [
+    {
+      "id": "color",
+      "label": {
+        "zh": "颜色",
+        "en": "Color"
+      }
+    },
+    {
+      "id": "typography",
+      "label": {
+        "zh": "字体与字号",
+        "en": "Typography"
+      }
+    },
+    {
+      "id": "radius",
+      "label": {
+        "zh": "圆角",
+        "en": "Radius"
+      }
+    },
+    {
+      "id": "spacing",
+      "label": {
+        "zh": "间距",
+        "en": "Spacing"
+      }
+    },
+    {
+      "id": "shadow",
+      "label": {
+        "zh": "阴影",
+        "en": "Shadow"
+      }
+    },
+    {
+      "id": "effect",
+      "label": {
+        "zh": "动效与渐变",
+        "en": "Effects"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "name": "--accent",
+      "group": "color",
+      "themes": {
+        "dark": "#4c8dff",
+        "light": "#2f74f2",
+        "hc": "#4da3ff"
+      }
+    },
+    {
+      "name": "--accent-contrast",
+      "group": "color",
+      "themes": {
+        "dark": "#ffffff",
+        "light": "#ffffff",
+        "hc": "#000"
+      }
+    },
+    {
+      "name": "--accent-hover",
+      "group": "color",
+      "themes": {
+        "dark": "#6ba0ff",
+        "light": "#1f63e0",
+        "hc": "#80bdff"
+      }
+    },
+    {
+      "name": "--amber",
+      "group": "color",
+      "themes": {
+        "dark": "#d29922",
+        "light": "#9a6700",
+        "hc": "#ffcc33"
+      }
+    },
+    {
+      "name": "--amber-bg",
+      "group": "color",
+      "themes": {
+        "dark": "rgba(210, 153, 34, 0.12)",
+        "light": "rgba(154, 103, 0, 0.1)",
+        "hc": null
+      }
+    },
+    {
+      "name": "--amber-border",
+      "group": "color",
+      "themes": {
+        "dark": "rgba(210, 153, 34, 0.4)",
+        "light": "rgba(154, 103, 0, 0.32)",
+        "hc": null
+      }
+    },
+    {
+      "name": "--beam-active-core",
+      "group": "effect",
+      "themes": {
+        "dark": null,
+        "light": "#1d55d6",
+        "hc": null
+      }
+    },
+    {
+      "name": "--beam-active-glow",
+      "group": "effect",
+      "themes": {
+        "dark": null,
+        "light": "rgba(29, 85, 214, .4)",
+        "hc": null
+      }
+    },
+    {
+      "name": "--beam-active-mid",
+      "group": "effect",
+      "themes": {
+        "dark": null,
+        "light": "rgba(38, 102, 220, .85)",
+        "hc": null
+      }
+    },
+    {
+      "name": "--beam-active-soft",
+      "group": "effect",
+      "themes": {
+        "dark": null,
+        "light": "rgba(56, 118, 232, .3)",
+        "hc": null
+      }
+    },
+    {
+      "name": "--beam-core",
+      "group": "effect",
+      "themes": {
+        "dark": "#e8f1ff",
+        "light": null,
+        "hc": null
+      }
+    },
+    {
+      "name": "--beam-glow",
+      "group": "effect",
+      "themes": {
+        "dark": "rgba(76, 141, 255, .55)",
+        "light": null,
+        "hc": null
+      }
+    },
+    {
+      "name": "--beam-hover-core",
+      "group": "effect",
+      "themes": {
+        "dark": null,
+        "light": "#8bb8ff",
+        "hc": null
+      }
+    },
+    {
+      "name": "--beam-hover-glow",
+      "group": "effect",
+      "themes": {
+        "dark": null,
+        "light": "rgba(120, 170, 255, .45)",
+        "hc": null
+      }
+    },
+    {
+      "name": "--beam-hover-mid",
+      "group": "effect",
+      "themes": {
+        "dark": null,
+        "light": "rgba(122, 175, 255, .8)",
+        "hc": null
+      }
+    },
+    {
+      "name": "--beam-hover-soft",
+      "group": "effect",
+      "themes": {
+        "dark": null,
+        "light": "rgba(150, 195, 255, .35)",
+        "hc": null
+      }
+    },
+    {
+      "name": "--beam-mid",
+      "group": "effect",
+      "themes": {
+        "dark": "rgba(150, 190, 255, .75)",
+        "light": null,
+        "hc": null
+      }
+    },
+    {
+      "name": "--beam-soft",
+      "group": "effect",
+      "themes": {
+        "dark": "rgba(96, 158, 255, .25)",
+        "light": null,
+        "hc": null
+      }
+    },
+    {
+      "name": "--bg-active",
+      "group": "color",
+      "themes": {
+        "dark": "rgba(255, 255, 255, 0.08)",
+        "light": "rgba(15, 23, 42, 0.08)",
+        "hc": "rgba(255, 255, 255, 0.18)"
+      }
+    },
+    {
+      "name": "--bg-app",
+      "group": "color",
+      "themes": {
+        "dark": "#0a0c0e",
+        "light": "#e3e7ed",
+        "hc": "#000000"
+      }
+    },
+    {
+      "name": "--bg-elevated",
+      "group": "color",
+      "themes": {
+        "dark": "#20242a",
+        "light": "#ffffff",
+        "hc": "#111111"
+      }
+    },
+    {
+      "name": "--bg-hover",
+      "group": "color",
+      "themes": {
+        "dark": "rgba(255, 255, 255, 0.05)",
+        "light": "rgba(15, 23, 42, 0.05)",
+        "hc": "rgba(255, 255, 255, 0.12)"
+      }
+    },
+    {
+      "name": "--bg-input",
+      "group": "color",
+      "themes": {
+        "dark": "#0a0c0e",
+        "light": "#ffffff",
+        "hc": "#000000"
+      }
+    },
+    {
+      "name": "--bg-main",
+      "group": "color",
+      "themes": {
+        "dark": "#16191d",
+        "light": "#f7f8fa",
+        "hc": "#0a0a0a"
+      }
+    },
+    {
+      "name": "--bg-modal",
+      "group": "color",
+      "themes": {
+        "dark": "var(--bg-overlay)",
+        "light": null,
+        "hc": null
+      }
+    },
+    {
+      "name": "--bg-overlay",
+      "group": "color",
+      "themes": {
+        "dark": "#232830",
+        "light": "#ffffff",
+        "hc": "#111111"
+      }
+    },
+    {
+      "name": "--bg-panel",
+      "group": "color",
+      "themes": {
+        "dark": "#16191d",
+        "light": "#f7f8fa",
+        "hc": "#0a0a0a"
+      }
+    },
+    {
+      "name": "--bg-selected",
+      "group": "color",
+      "themes": {
+        "dark": "#2a4a7f",
+        "light": "#cfe0ff",
+        "hc": "#0b3d91"
+      }
+    },
+    {
+      "name": "--bg-sidebar",
+      "group": "color",
+      "themes": {
+        "dark": "#0a0c0e",
+        "light": "#e3e7ed",
+        "hc": "#000000"
+      }
+    },
+    {
+      "name": "--bg-track",
+      "group": "color",
+      "themes": {
+        "dark": "#23272d",
+        "light": "#e2e6ea",
+        "hc": "#333"
+      }
+    },
+    {
+      "name": "--border",
+      "group": "color",
+      "themes": {
+        "dark": "#262a31",
+        "light": "#d9dde2",
+        "hc": "#7a7a7a"
+      }
+    },
+    {
+      "name": "--border-focus",
+      "group": "color",
+      "themes": {
+        "dark": "#4c8dff",
+        "light": "#3b82f6",
+        "hc": "#ffd400"
+      }
+    },
+    {
+      "name": "--border-strong",
+      "group": "color",
+      "themes": {
+        "dark": "#33383f",
+        "light": "#c4cad2",
+        "hc": "#b0b0b0"
+      }
+    },
+    {
+      "name": "--chip-head-fg",
+      "group": "color",
+      "themes": {
+        "dark": "#9ec5ff",
+        "light": "#1f5fd1",
+        "hc": null
+      }
+    },
+    {
+      "name": "--code-bg",
+      "group": "color",
+      "themes": {
+        "dark": "#0c0f12",
+        "light": "#e9edf3",
+        "hc": "#000000"
+      }
+    },
+    {
+      "name": "--composer-bg",
+      "group": "color",
+      "themes": {
+        "dark": "#010205",
+        "light": "#ffffff",
+        "hc": "#000000"
+      }
+    },
+    {
+      "name": "--composer-border",
+      "group": "color",
+      "themes": {
+        "dark": "#2f7bff",
+        "light": "#2f74f2",
+        "hc": "#ffd400"
+      }
+    },
+    {
+      "name": "--cyan",
+      "group": "color",
+      "themes": {
+        "dark": "#39c5cf",
+        "light": null,
+        "hc": null
+      }
+    },
+    {
+      "name": "--diff-add-bg",
+      "group": "color",
+      "themes": {
+        "dark": "rgba(46, 160, 67, 0.15)",
+        "light": "#e6ffec",
+        "hc": "rgba(63,224,106,.22)"
+      }
+    },
+    {
+      "name": "--diff-add-gutter",
+      "group": "color",
+      "themes": {
+        "dark": "rgba(63, 185, 80, 0.28)",
+        "light": "#ccffd8",
+        "hc": null
+      }
+    },
+    {
+      "name": "--diff-add-word",
+      "group": "color",
+      "themes": {
+        "dark": "rgba(46, 160, 67, 0.42)",
+        "light": "#abf2bc",
+        "hc": null
+      }
+    },
+    {
+      "name": "--diff-del-bg",
+      "group": "color",
+      "themes": {
+        "dark": "rgba(248, 81, 73, 0.15)",
+        "light": "#ffebe9",
+        "hc": "rgba(255,107,107,.22)"
+      }
+    },
+    {
+      "name": "--diff-del-gutter",
+      "group": "color",
+      "themes": {
+        "dark": "rgba(248, 81, 73, 0.28)",
+        "light": "#ffd7d5",
+        "hc": null
+      }
+    },
+    {
+      "name": "--diff-del-word",
+      "group": "color",
+      "themes": {
+        "dark": "rgba(248, 81, 73, 0.42)",
+        "light": "#ffc1bf",
+        "hc": null
+      }
+    },
+    {
+      "name": "--diff-filler",
+      "group": "color",
+      "themes": {
+        "dark": "rgba(139, 148, 158, 0.14)",
+        "light": "rgba(101, 109, 118, 0.12)",
+        "hc": "rgba(255,255,255,.16)"
+      }
+    },
+    {
+      "name": "--font-body",
+      "group": "typography",
+      "themes": {
+        "dark": "-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'PingFang SC', 'Microsoft YaHei', sans-serif",
+        "light": null,
+        "hc": null
+      }
+    },
+    {
+      "name": "--font-display",
+      "group": "typography",
+      "themes": {
+        "dark": "var(--font-body)",
+        "light": null,
+        "hc": null
+      }
+    },
+    {
+      "name": "--font-mono",
+      "group": "typography",
+      "themes": {
+        "dark": "'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace",
+        "light": null,
+        "hc": null
+      }
+    },
+    {
+      "name": "--fs-2xl",
+      "group": "typography",
+      "themes": {
+        "dark": "20px",
+        "light": null,
+        "hc": null
+      }
+    },
+    {
+      "name": "--fs-2xs",
+      "group": "typography",
+      "themes": {
+        "dark": "9px",
+        "light": null,
+        "hc": null
+      }
+    },
+    {
+      "name": "--fs-3xl",
+      "group": "typography",
+      "themes": {
+        "dark": "36px",
+        "light": null,
+        "hc": null
+      }
+    },
+    {
+      "name": "--fs-glyph",
+      "group": "typography",
+      "themes": {
+        "dark": "8.5px",
+        "light": null,
+        "hc": null
+      }
+    },
+    {
+      "name": "--fs-lg",
+      "group": "typography",
+      "themes": {
+        "dark": "13.5px",
+        "light": null,
+        "hc": null
+      }
+    },
+    {
+      "name": "--fs-md",
+      "group": "typography",
+      "themes": {
+        "dark": "12.5px",
+        "light": null,
+        "hc": null
+      }
+    },
+    {
+      "name": "--fs-sm",
+      "group": "typography",
+      "themes": {
+        "dark": "11.5px",
+        "light": null,
+        "hc": null
+      }
+    },
+    {
+      "name": "--fs-xl",
+      "group": "typography",
+      "themes": {
+        "dark": "16px",
+        "light": null,
+        "hc": null
+      }
+    },
+    {
+      "name": "--fs-xs",
+      "group": "typography",
+      "themes": {
+        "dark": "10.5px",
+        "light": null,
+        "hc": null
+      }
+    },
+    {
+      "name": "--ft-ts",
+      "group": "color",
+      "themes": {
+        "dark": "#4c8dff",
+        "light": "#2f74f2",
+        "hc": null
+      }
+    },
+    {
+      "name": "--fw-bold",
+      "group": "typography",
+      "themes": {
+        "dark": "700",
+        "light": null,
+        "hc": null
+      }
+    },
+    {
+      "name": "--fw-medium",
+      "group": "typography",
+      "themes": {
+        "dark": "500",
+        "light": null,
+        "hc": null
+      }
+    },
+    {
+      "name": "--fw-regular",
+      "group": "typography",
+      "themes": {
+        "dark": "400",
+        "light": null,
+        "hc": null
+      }
+    },
+    {
+      "name": "--fw-semibold",
+      "group": "typography",
+      "themes": {
+        "dark": "600",
+        "light": null,
+        "hc": null
+      }
+    },
+    {
+      "name": "--git-modified",
+      "group": "color",
+      "themes": {
+        "dark": "#6ba0ff",
+        "light": "#1f63e0",
+        "hc": null
+      }
+    },
+    {
+      "name": "--green",
+      "group": "color",
+      "themes": {
+        "dark": "#3fb950",
+        "light": "#1a7f37",
+        "hc": "#3fe06a"
+      }
+    },
+    {
+      "name": "--green-bg",
+      "group": "color",
+      "themes": {
+        "dark": "rgba(63, 185, 80, 0.13)",
+        "light": "rgba(26, 127, 55, 0.1)",
+        "hc": null
+      }
+    },
+    {
+      "name": "--green-border",
+      "group": "color",
+      "themes": {
+        "dark": "rgba(63, 185, 80, 0.45)",
+        "light": "rgba(26, 127, 55, 0.35)",
+        "hc": null
+      }
+    },
+    {
+      "name": "--green-text",
+      "group": "color",
+      "themes": {
+        "dark": "#56d364",
+        "light": "#1a7f37",
+        "hc": null
+      }
+    },
+    {
+      "name": "--lane-1",
+      "group": "color",
+      "themes": {
+        "dark": "#4c8dff",
+        "light": "#2f74f2",
+        "hc": null
+      }
+    },
+    {
+      "name": "--lh",
+      "group": "typography",
+      "themes": {
+        "dark": "normal",
+        "light": null,
+        "hc": null
+      }
+    },
+    {
+      "name": "--logo",
+      "group": "color",
+      "themes": {
+        "dark": "#7C6BFF",
+        "light": "#7C6BFF",
+        "hc": "#A896FF"
+      }
+    },
+    {
+      "name": "--logo-2",
+      "group": "color",
+      "themes": {
+        "dark": "#2EE0B5",
+        "light": "#2EE0B5",
+        "hc": "#54E6BF"
+      }
+    },
+    {
+      "name": "--on-accent",
+      "group": "color",
+      "themes": {
+        "dark": "#ffffff",
+        "light": "#ffffff",
+        "hc": null
+      }
+    },
+    {
+      "name": "--on-amber",
+      "group": "color",
+      "themes": {
+        "dark": "#111111",
+        "light": "#111111",
+        "hc": null
+      }
+    },
+    {
+      "name": "--panel-gutter",
+      "group": "spacing",
+      "themes": {
+        "dark": "var(--sp-3)",
+        "light": null,
+        "hc": null
+      }
+    },
+    {
+      "name": "--pink",
+      "group": "color",
+      "themes": {
+        "dark": "#db61a2",
+        "light": null,
+        "hc": null
+      }
+    },
+    {
+      "name": "--purple",
+      "group": "color",
+      "themes": {
+        "dark": "#b07ce0",
+        "light": "#8250df",
+        "hc": null
+      }
+    },
+    {
+      "name": "--radius-control",
+      "group": "radius",
+      "themes": {
+        "dark": "var(--radius-s)",
+        "light": null,
+        "hc": null
+      }
+    },
+    {
+      "name": "--radius-full",
+      "group": "radius",
+      "themes": {
+        "dark": "999px",
+        "light": null,
+        "hc": null
+      }
+    },
+    {
+      "name": "--radius-l",
+      "group": "radius",
+      "themes": {
+        "dark": "10px",
+        "light": null,
+        "hc": null
+      }
+    },
+    {
+      "name": "--radius-m",
+      "group": "radius",
+      "themes": {
+        "dark": "8px",
+        "light": null,
+        "hc": null
+      }
+    },
+    {
+      "name": "--radius-s",
+      "group": "radius",
+      "themes": {
+        "dark": "6px",
+        "light": null,
+        "hc": null
+      }
+    },
+    {
+      "name": "--radius-xl",
+      "group": "radius",
+      "themes": {
+        "dark": "12px",
+        "light": null,
+        "hc": null
+      }
+    },
+    {
+      "name": "--radius-xs",
+      "group": "radius",
+      "themes": {
+        "dark": "4px",
+        "light": null,
+        "hc": null
+      }
+    },
+    {
+      "name": "--red",
+      "group": "color",
+      "themes": {
+        "dark": "#f47067",
+        "light": "#cf222e",
+        "hc": "#ff6b6b"
+      }
+    },
+    {
+      "name": "--red-bg",
+      "group": "color",
+      "themes": {
+        "dark": "rgba(248, 81, 73, 0.12)",
+        "light": "rgba(207, 34, 46, 0.09)",
+        "hc": null
+      }
+    },
+    {
+      "name": "--red-border",
+      "group": "color",
+      "themes": {
+        "dark": "rgba(248, 81, 73, 0.5)",
+        "light": "rgba(207, 34, 46, 0.38)",
+        "hc": null
+      }
+    },
+    {
+      "name": "--red-btn",
+      "group": "color",
+      "themes": {
+        "dark": "#e5484d",
+        "light": "#cf222e",
+        "hc": null
+      }
+    },
+    {
+      "name": "--red-text",
+      "group": "color",
+      "themes": {
+        "dark": "#ff7b72",
+        "light": "#cf222e",
+        "hc": null
+      }
+    },
+    {
+      "name": "--ring-focus",
+      "group": "color",
+      "themes": {
+        "dark": "rgba(76, 141, 255, 0.35)",
+        "light": "rgba(59, 130, 246, 0.28)",
+        "hc": "rgba(255, 212, 0, 0.45)"
+      }
+    },
+    {
+      "name": "--scrim",
+      "group": "color",
+      "themes": {
+        "dark": "rgba(0, 0, 0, 0.45)",
+        "light": "rgba(15, 23, 42, 0.28)",
+        "hc": "rgba(0, 0, 0, 0.6)"
+      }
+    },
+    {
+      "name": "--sel-accent",
+      "group": "color",
+      "themes": {
+        "dark": "#4c8dff",
+        "light": "#2f74f2",
+        "hc": "#4da3ff"
+      }
+    },
+    {
+      "name": "--sel-bg",
+      "group": "color",
+      "themes": {
+        "dark": "#16191d",
+        "light": "#f7f8fa",
+        "hc": "#0a0a0a"
+      }
+    },
+    {
+      "name": "--sel-bg-hover",
+      "group": "color",
+      "themes": {
+        "dark": "#20242a",
+        "light": "#eef1f5",
+        "hc": "#111111"
+      }
+    },
+    {
+      "name": "--sel-border",
+      "group": "color",
+      "themes": {
+        "dark": "#262a31",
+        "light": "#d9dde2",
+        "hc": "#7a7a7a"
+      }
+    },
+    {
+      "name": "--sel-border-strong",
+      "group": "color",
+      "themes": {
+        "dark": "#33383f",
+        "light": "#c4cad2",
+        "hc": "#b0b0b0"
+      }
+    },
+    {
+      "name": "--sel-radius",
+      "group": "color",
+      "themes": {
+        "dark": "8px",
+        "light": "8px",
+        "hc": "8px"
+      }
+    },
+    {
+      "name": "--sel-tag-bg",
+      "group": "color",
+      "themes": {
+        "dark": "rgba(255, 255, 255, 0.06)",
+        "light": "rgba(15, 23, 42, 0.06)",
+        "hc": "rgba(255, 255, 255, 0.12)"
+      }
+    },
+    {
+      "name": "--sel-tag-fg",
+      "group": "color",
+      "themes": {
+        "dark": "#a6adb7",
+        "light": "#525c69",
+        "hc": "#e6e6e6"
+      }
+    },
+    {
+      "name": "--sel-text-1",
+      "group": "color",
+      "themes": {
+        "dark": "#e7eaee",
+        "light": "#1c232c",
+        "hc": "#ffffff"
+      }
+    },
+    {
+      "name": "--sel-text-2",
+      "group": "color",
+      "themes": {
+        "dark": "#a6adb7",
+        "light": "#525c69",
+        "hc": "#e6e6e6"
+      }
+    },
+    {
+      "name": "--shadow-bar",
+      "group": "shadow",
+      "themes": {
+        "dark": "0 1px 0 rgba(255, 255, 255, 0.03)",
+        "light": "0 1px 0 rgba(15, 23, 42, 0.04)",
+        "hc": null
+      }
+    },
+    {
+      "name": "--shadow-control",
+      "group": "shadow",
+      "themes": {
+        "dark": "none",
+        "light": null,
+        "hc": null
+      }
+    },
+    {
+      "name": "--shadow-pop",
+      "group": "shadow",
+      "themes": {
+        "dark": "0 10px 32px rgba(0, 0, 0, 0.45), 0 2px 8px rgba(0, 0, 0, 0.35)",
+        "light": "0 12px 36px rgba(15, 23, 42, 0.16), 0 2px 8px rgba(15, 23, 42, 0.08)",
+        "hc": "0 0 0 1px #b0b0b0, 0 10px 32px rgba(0,0,0,.6)"
+      }
+    },
+    {
+      "name": "--sp-1",
+      "group": "spacing",
+      "themes": {
+        "dark": "2px",
+        "light": null,
+        "hc": null
+      }
+    },
+    {
+      "name": "--style-alpha",
+      "group": "effect",
+      "themes": {
+        "dark": "1",
+        "light": null,
+        "hc": null
+      }
+    },
+    {
+      "name": "--syn-comment",
+      "group": "color",
+      "themes": {
+        "dark": "#6a737d",
+        "light": "#a0a1a7",
+        "hc": "#b0b0b0"
+      }
+    },
+    {
+      "name": "--syn-fn",
+      "group": "color",
+      "themes": {
+        "dark": "#dcdcaa",
+        "light": "#b76b01",
+        "hc": null
+      }
+    },
+    {
+      "name": "--syn-keyword",
+      "group": "color",
+      "themes": {
+        "dark": "#c586c0",
+        "light": "#a626a4",
+        "hc": "#ff9cf5"
+      }
+    },
+    {
+      "name": "--syn-number",
+      "group": "color",
+      "themes": {
+        "dark": "#b5cea8",
+        "light": "#c9831f",
+        "hc": null
+      }
+    },
+    {
+      "name": "--syn-plain",
+      "group": "color",
+      "themes": {
+        "dark": "#d4d7db",
+        "light": "#383a42",
+        "hc": null
+      }
+    },
+    {
+      "name": "--syn-string",
+      "group": "color",
+      "themes": {
+        "dark": "#98c379",
+        "light": "#50a14f",
+        "hc": null
+      }
+    },
+    {
+      "name": "--syn-type",
+      "group": "color",
+      "themes": {
+        "dark": "#4ec9b0",
+        "light": "#0184bc",
+        "hc": null
+      }
+    },
+    {
+      "name": "--text-1",
+      "group": "color",
+      "themes": {
+        "dark": "#e7eaee",
+        "light": "#1c232c",
+        "hc": "#ffffff"
+      }
+    },
+    {
+      "name": "--text-2",
+      "group": "color",
+      "themes": {
+        "dark": "#a6adb7",
+        "light": "#525c69",
+        "hc": "#e6e6e6"
+      }
+    },
+    {
+      "name": "--text-3",
+      "group": "color",
+      "themes": {
+        "dark": "#6f7680",
+        "light": "#8b94a1",
+        "hc": "#bdbdbd"
+      }
+    },
+    {
+      "name": "--text-invert",
+      "group": "color",
+      "themes": {
+        "dark": "#101215",
+        "light": "#ffffff",
+        "hc": "#000"
+      }
+    },
+    {
+      "name": "--text-on-selected",
+      "group": "color",
+      "themes": {
+        "dark": "#ffffff",
+        "light": "var(--text-1)",
+        "hc": "#ffffff"
+      }
+    },
+    {
+      "name": "--win-close",
+      "group": "color",
+      "themes": {
+        "dark": "#e81123",
+        "light": null,
+        "hc": null
+      }
+    }
+  ]
+}
